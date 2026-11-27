@@ -1,0 +1,295 @@
+{
+ "note": "csp21 题解视频本地化映射：原来的网易 CDN 地址 → 自建 OpenList 上的存放位置",
+ "site": "http://52steam.run:5244",
+ "dir": "/hydro/csp21/videos",
+ "signNote": "页面里写的是带 sign 的直链（/p/<path>?sign=xxx）。若 OpenList 换了签名密钥，需按上面的 openlistPath 重新取直链。",
+ "items": [
+  {
+   "n": 1,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657357500922%E7%AC%AC%E4%B9%9D%E9%A2%98.mp4",
+   "originalName": "1657357500922第九题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q01.mp4",
+   "size": 2477033
+  },
+  {
+   "n": 2,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362258968%E7%AC%AC3%E9%A2%98.mp4",
+   "originalName": "1657362258968第3题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q02.mp4",
+   "size": 3172667
+  },
+  {
+   "n": 3,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362355793%E7%AC%AC7%E9%A2%98.mp4",
+   "originalName": "1657362355793第7题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q03.mp4",
+   "size": 4664981
+  },
+  {
+   "n": 4,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/16854524409452022CSP13.mp4",
+   "originalName": "16854524409452022CSP13.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q04.mp4",
+   "size": 54185579
+  },
+  {
+   "n": 5,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068077073923%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E4%BA%8C%E9%A2%98.mp4",
+   "originalName": "172068077073923年真题题解+第二题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q05.mp4",
+   "size": 29853510
+  },
+  {
+   "n": 6,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068110818923%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E4%B9%9D%E9%A2%98.mp4",
+   "originalName": "172068110818923年真题题解+第九题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q06.mp4",
+   "size": 51436648
+  },
+  {
+   "n": 7,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657289027191%E7%AC%AC2%E9%A2%98.mp4",
+   "originalName": "1657289027191第2题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q07.mp4",
+   "size": 4600599
+  },
+  {
+   "n": 8,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657289551539%E7%AC%AC9%E9%A2%98.mp4",
+   "originalName": "1657289551539第9题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q08.mp4",
+   "size": 3670828
+  },
+  {
+   "n": 9,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657357629874%E7%AC%AC%E5%8D%81%E4%B8%89%E9%A2%98.mp4",
+   "originalName": "1657357629874第十三题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q09.mp4",
+   "size": 11611630
+  },
+  {
+   "n": 10,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657357545039%E7%AC%AC%E5%8D%81%E9%A2%98.mp4",
+   "originalName": "1657357545039第十题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q10.mp4",
+   "size": 7293221
+  },
+  {
+   "n": 11,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362559445%E7%AC%AC12%E9%A2%98.mp4",
+   "originalName": "1657362559445第12题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q11.mp4",
+   "size": 19644955
+  },
+  {
+   "n": 12,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657358490294%E7%AC%AC%E5%8D%81%E4%BA%94%E9%A2%98.mp4",
+   "originalName": "1657358490294第十五题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q12.mp4",
+   "size": 12783604
+  },
+  {
+   "n": 13,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362462706%E7%AC%AC10%E9%A2%98.mp4",
+   "originalName": "1657362462706第10题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q13.mp4",
+   "size": 10078681
+  },
+  {
+   "n": 14,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657357730374%E7%AC%AC%E5%8D%81%E5%9B%9B%E9%A2%98.mp4",
+   "originalName": "1657357730374第十四题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q14.mp4",
+   "size": 17262558
+  },
+  {
+   "n": 15,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657289435499%E7%AC%AC7%E9%A2%98.mp4",
+   "originalName": "1657289435499第7题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q15.mp4",
+   "size": 28405931
+  },
+  {
+   "n": 16,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068110565123%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E5%85%AD%E9%A2%98.mp4",
+   "originalName": "172068110565123年真题题解+第六题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q16.mp4",
+   "size": 91897647
+  },
+  {
+   "n": 17,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068133499523%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E5%8D%81%E5%9B%9B%E9%A2%98.mp4",
+   "originalName": "172068133499523年真题题解+第十四题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q17.mp4",
+   "size": 34227087
+  },
+  {
+   "n": 18,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657356519380%E7%AC%AC%E5%9B%9B%E9%A2%98.mp4",
+   "originalName": "1657356519380第四题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q18.mp4",
+   "size": 8291526
+  },
+  {
+   "n": 19,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068132026223%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E5%8D%81%E4%B8%89%E9%A2%98.mp4",
+   "originalName": "172068132026223年真题题解+第十三题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q19.mp4",
+   "size": 22775106
+  },
+  {
+   "n": 20,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/16854480585992022CSP03.mp4",
+   "originalName": "16854480585992022CSP03.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q20.mp4",
+   "size": 4341251
+  },
+  {
+   "n": 21,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657289350090%E7%AC%AC6%E9%A2%98.mp4",
+   "originalName": "1657289350090第6题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q21.mp4",
+   "size": 25243308
+  },
+  {
+   "n": 22,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657356613816%E7%AC%AC%E4%B8%83%E9%A2%98.mp4",
+   "originalName": "1657356613816第七题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q22.mp4",
+   "size": 15126822
+  },
+  {
+   "n": 23,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362425205%E7%AC%AC9%E9%A2%98.mp4",
+   "originalName": "1657362425205第9题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q23.mp4",
+   "size": 8803126
+  },
+  {
+   "n": 24,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/16854486041742022CSP06.mp4",
+   "originalName": "16854486041742022CSP06.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q24.mp4",
+   "size": 80417313
+  },
+  {
+   "n": 25,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657289502838%E7%AC%AC8%E9%A2%98.mp4",
+   "originalName": "1657289502838第8题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q25.mp4",
+   "size": 13350790
+  },
+  {
+   "n": 26,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657357599407%E7%AC%AC%E5%8D%81%E4%BA%8C%E9%A2%98.mp4",
+   "originalName": "1657357599407第十二题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q26.mp4",
+   "size": 10873365
+  },
+  {
+   "n": 27,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362393152%E7%AC%AC8%E9%A2%98.mp4",
+   "originalName": "1657362393152第8题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q27.mp4",
+   "size": 14697244
+  },
+  {
+   "n": 28,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657290980155%E7%AC%AC14%E9%A2%98.mp4",
+   "originalName": "1657290980155第14题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q28.mp4",
+   "size": 167643961
+  },
+  {
+   "n": 29,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068076594423%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E4%BA%94%E9%A2%98.mp4",
+   "originalName": "172068076594423年真题题解+第五题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q29.mp4",
+   "size": 23938281
+  },
+  {
+   "n": 30,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068133184423%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E5%8D%81%E4%B8%80%E9%A2%98.mp4",
+   "originalName": "172068133184423年真题题解+第十一题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q30.mp4",
+   "size": 90232657
+  },
+  {
+   "n": 31,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657356650340%E7%AC%AC%E5%85%AB%E9%A2%98.mp4",
+   "originalName": "1657356650340第八题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q31.mp4",
+   "size": 7253869
+  },
+  {
+   "n": 32,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362327183%E7%AC%AC6%E9%A2%98.mp4",
+   "originalName": "1657362327183第6题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q32.mp4",
+   "size": 2139127
+  },
+  {
+   "n": 33,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657356544873%E7%AC%AC%E4%BA%94%E9%A2%98.mp4",
+   "originalName": "1657356544873第五题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q33.mp4",
+   "size": 21406325
+  },
+  {
+   "n": 34,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362286854%E7%AC%AC4%E9%A2%98.mp4",
+   "originalName": "1657362286854第4题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q34.mp4",
+   "size": 9417725
+  },
+  {
+   "n": 35,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/16571952085122019-1.mp4",
+   "originalName": "16571952085122019-1.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q35.mp4",
+   "size": 3302856
+  },
+  {
+   "n": 36,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362235311%E7%AC%AC2%E9%A2%98+%281%29.mp4",
+   "originalName": "1657362235311第2题+(1).mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q36.mp4",
+   "size": 710833
+  },
+  {
+   "n": 37,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/172068133422023%E5%B9%B4%E7%9C%9F%E9%A2%98%E9%A2%98%E8%A7%A3+%E7%AC%AC%E5%8D%81%E4%BA%94%E9%A2%98.mp4",
+   "originalName": "172068133422023年真题题解+第十五题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q37.mp4",
+   "size": 19563988
+  },
+  {
+   "n": 38,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657688990018%E7%AC%AC%E4%B8%80%E9%A2%98.mp4",
+   "originalName": "1657688990018第一题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q38.mp4",
+   "size": 36517025
+  },
+  {
+   "n": 39,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657356285182%E7%AC%AC%E4%BA%8C%E9%A2%98.mp4",
+   "originalName": "1657356285182第二题.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q39.mp4",
+   "size": 6302256
+  },
+  {
+   "n": 40,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/1657362163244%E7%AC%AC1%E9%A2%98+%281%29.mp4",
+   "originalName": "1657362163244第1题+(1).mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q40.mp4",
+   "size": 11110241
+  },
+  {
+   "n": 41,
+   "originalUrl": "https://ydschool-video.nosdn.127.net/16854478728912022CSP01.mp4",
+   "originalName": "16854478728912022CSP01.mp4",
+   "openlistPath": "/hydro/csp21/videos/csp21-q41.mp4",
+   "size": 12644618
+  }
+ ]
+}

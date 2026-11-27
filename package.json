@@ -1,0 +1,7 @@
+{
+  "name": "csp21",
+  "version": "0.1.5",
+  "description": "CSP 21天闯关：单文件闯关页挂到站内，进度按登录账号存库（GET /csp21，POST /csp21/api/progress）",
+  "main": "index.ts",
+  "keywords": ["hydrooj", "addon", "csp", "challenge", "21days"]
+}
